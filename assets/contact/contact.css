@@ -18,3 +18,7 @@
 .esm-contact .esm-detail a{color:#d4f5de;text-underline-offset:3px}
 .esm-contact .esm-copy{width:auto}
 .esm-contact .esm-status{min-height:1em}
+:where(.esm-contact-launcher){appearance:none;background:transparent;color:inherit;font:inherit;cursor:pointer}
+.esm-contact-icon{color:var(--studio-emerald,var(--emerald-d,var(--grey,#2f5d4f)))}
+.esm-contact-inline{border:0;padding:0;text-decoration:underline;text-underline-offset:.18em}
+.esm-contact-launcher:focus-visible{outline:2px solid currentColor;outline-offset:3px}
