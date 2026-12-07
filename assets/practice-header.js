@@ -17,3 +17,6 @@ if (practiceMenu) {
     }
   });
 }
+
+// Load the site contact menu while keeping the WhatsApp link as a fallback.
+import('/assets/contact/contact.js').catch(() => {});
