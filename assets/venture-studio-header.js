@@ -30,3 +30,6 @@ document.addEventListener('keydown', (event) => {
 });
 
 window.matchMedia('(max-width: 767px)').addEventListener('change', closeStudioMenu);
+
+// Load the site contact menu while keeping the WhatsApp link as a fallback.
+import('/assets/contact/contact.js').catch(() => {});
