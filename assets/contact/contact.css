@@ -1,0 +1,20 @@
+.esm-contact{position:fixed;z-index:510;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));font:1rem/1.45 system-ui,sans-serif;color:#f5f6ef;text-align:left}
+.esm-contact [hidden]{display:none!important}
+.esm-contact button,.esm-contact a{font:inherit}
+.esm-contact button{cursor:pointer}
+.esm-contact button:focus-visible,.esm-contact a:focus-visible{outline:3px solid #e0b763;outline-offset:3px}
+.esm-contact .esm-trigger{display:flex;gap:.55rem;align-items:center;background:#b6e5c8;color:#102b20;border:none;border-radius:5rem;padding:.7rem 1.05rem;min-height:46px;font-weight:700;box-shadow:0 .4rem 1.4rem #10251d55}
+.esm-contact .esm-trigger svg{width:1.2rem;height:1.2rem;fill:none;stroke:currentColor;stroke-width:1.6}
+.esm-contact .esm-panel{position:absolute;right:0;bottom:calc(100% + .7rem);box-sizing:border-box;width:min(350px,calc(100vw - 2rem));max-height:calc(100dvh - 5.8rem);overflow:auto;overscroll-behavior:contain;background:#163329;color:#f5f6ef;border:1px solid #537264;border-radius:.9rem;box-shadow:0 1rem 3rem #10251d66;padding:1rem}
+.esm-contact .esm-panel h2{font:1.46rem/1.18 Georgia,serif;margin:0 2rem .4rem 0;color:inherit}
+.esm-contact .esm-panel p{font-size:.9rem;margin:.4rem 0;color:#d4e1d7}
+.esm-contact .esm-close{position:absolute;right:.6rem;top:.55rem;border:1px solid #77988a;background:transparent;color:inherit;border-radius:50%;min-width:36px;min-height:36px}
+.esm-contact .esm-entry,.esm-contact .esm-copy{box-sizing:border-box;display:flex;align-items:center;text-align:left;gap:.65rem;color:#f5f6ef;text-decoration:none;background:#255043;border:1px solid #688d7c;border-radius:.6rem;min-height:44px;padding:.45rem .65rem;margin:.4rem 0;width:100%;font-weight:650}
+.esm-contact .esm-entry:hover,.esm-contact .esm-copy:hover{background:#356657}
+.esm-contact .esm-entry small{display:block;font-size:.85rem;color:#daebdf;font-weight:400}
+.esm-contact .esm-mark{display:grid;place-items:center;flex:0 0 2rem;height:2rem;background:#396957;color:#f1fbf4;border-radius:.4rem;font-size:.78rem}
+.esm-contact .esm-detail{padding:.55rem 0;border-top:1px solid #537264}
+.esm-contact .esm-detail img{display:block;border-radius:.35rem;background:white;padding:.5rem;width:min(175px,100%);height:auto;margin:.4rem auto;box-sizing:border-box}
+.esm-contact .esm-detail a{color:#d4f5de;text-underline-offset:3px}
+.esm-contact .esm-copy{width:auto}
+.esm-contact .esm-status{min-height:1em}
